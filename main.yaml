@@ -35,6 +35,4 @@ jobs:
           name: build-artifact
           path: dist/
 
-        concurrency:
-          group: ${{ github.workflow }}-${{ github.ref }}
-          cancel-in-progress: true
+      
