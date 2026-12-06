@@ -1,0 +1,10 @@
+{
+  "name": "dawn-concurrency-service",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sample service with overlapping run contention and shared test state",
+  "scripts": {
+    "test": "node --test",
+    "build": "node -e \"const fs = require('fs'); fs.mkdirSync('dist', { recursive: true }); fs.writeFileSync('dist/build-info.txt', 'built\\n'); console.log('Build complete');\""
+  }
+}
