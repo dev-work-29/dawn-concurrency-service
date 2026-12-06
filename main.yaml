@@ -27,8 +27,14 @@ jobs:
       - name: Build bundle
         run: npm run build
 
+        
+
       - name: Upload build artifact
         uses: actions/upload-artifact@v6
         with:
           name: build-artifact
           path: dist/
+
+        concurrency:
+          group: ${{ github.workflow }}-${{ github.ref }}
+          cancel-in-progress: true
