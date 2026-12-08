@@ -7,7 +7,7 @@ const sharedStatePath = path.join(__dirname, '.shared-test-state.json');
 
 test('writes and reads shared state file', () => {
   fs.writeFileSync(sharedStatePath, JSON.stringify({ status: 'writing' }));
-  const current = JSON.parse(fs.readFileSync
+  const current = JSON.parse(fs.readFileSync(sharedStatePath,'utf8'));
   assert.equal(current.status, 'writing');
   if (fs.existsSync(sharedStatePath)) {
     fs.unlinkSync(sharedStatePath);
