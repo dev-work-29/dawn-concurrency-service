@@ -1,7 +1,7 @@
 {
   "name": "dawn-concurrency-service",
-  "version": "1.0.0",
-  "private": "true",
+  "version": 
+  "private": 
   "description": "Sample service with overlapping run contention and shared test state",
   "scripts": {
     "test": "node --test",
